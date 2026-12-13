@@ -1,0 +1,133 @@
+{
+    "id": "animetosho-updated",
+    "name": "AnimeTosho (Updated)",
+    "version": "1.0.0",
+    "language": "typescript",
+    "type": "anime-torrent-provider",
+    "description": "AnimeTosho torrent provider with filter words and standard dub tags. Type filter words in the search box: bd, remux, web, dvd, dub (English audio), german, hevc, av1, 1080, 720... Put - in front to exclude (-web).",
+    "author": "Faddix, Island, Meo",
+    "icon": "https://raw.githubusercontent.com/faddix/seanime-animetosho-new/main/src/animetosho-new-logo.png",
+    "lang": "multi",
+    "userConfig": {
+        "version": 4,
+        "requiresConfig": false,
+        "fields": [
+            {
+                "type": "text",
+                "name": "jsonURL",
+                "label": "Feed URL",
+                "default": "https://feed.animetosho.net/feed/json"
+            },
+            {
+                "type": "text",
+                "name": "fallbackJsonURL",
+                "label": "Fallback feed URL (optional)",
+                "default": ""
+            },
+            {
+                "type": "text",
+                "name": "maxPages",
+                "label": "Max pages to fetch",
+                "default": "3"
+            },
+            {
+                "type": "select",
+                "name": "searchOrder",
+                "label": "Search fetch order",
+                "default": "size-d",
+                "options": [
+                    {
+                        "value": "size-a",
+                        "label": "Size (smallest first)"
+                    },
+                    {
+                        "value": "size-d",
+                        "label": "Size (largest first)"
+                    },
+                    {
+                        "value": "date-a",
+                        "label": "Date (oldest first)"
+                    },
+                    {
+                        "value": "date-d",
+                        "label": "Date (newest first)"
+                    }
+                ]
+            },
+            {
+                "type": "select",
+                "name": "batchSearchOrder",
+                "label": "Batch fetch order",
+                "default": "size-d",
+                "options": [
+                    {
+                        "value": "size-a",
+                        "label": "Size (smallest first)"
+                    },
+                    {
+                        "value": "size-d",
+                        "label": "Size (largest first)"
+                    },
+                    {
+                        "value": "date-a",
+                        "label": "Date (oldest first)"
+                    },
+                    {
+                        "value": "date-d",
+                        "label": "Date (newest first)"
+                    }
+                ]
+            },
+            {
+                "type": "select",
+                "name": "singleEpisodeSearchOrder",
+                "label": "Single episode fetch order",
+                "default": "size-d",
+                "options": [
+                    {
+                        "value": "size-a",
+                        "label": "Size (smallest first)"
+                    },
+                    {
+                        "value": "size-d",
+                        "label": "Size (largest first)"
+                    },
+                    {
+                        "value": "date-a",
+                        "label": "Date (oldest first)"
+                    },
+                    {
+                        "value": "date-d",
+                        "label": "Date (newest first)"
+                    }
+                ]
+            },
+            {
+                "type": "select",
+                "name": "latestTorrentsOrder",
+                "label": "Latest torrents fetch order",
+                "default": "date-d",
+                "options": [
+                    {
+                        "value": "size-a",
+                        "label": "Size (smallest first)"
+                    },
+                    {
+                        "value": "size-d",
+                        "label": "Size (largest first)"
+                    },
+                    {
+                        "value": "date-a",
+                        "label": "Date (oldest first)"
+                    },
+                    {
+                        "value": "date-d",
+                        "label": "Date (newest first)"
+                    }
+                ]
+            }
+        ]
+    },
+    "payloadURI": "https://raw.githubusercontent.com/meowmingo/animetosho_updated/main/animetosho-updated.ts",
+    "manifestURI": "https://raw.githubusercontent.com/meowmingo/animetosho_updated/main/animetosho-updated.json"
+}
