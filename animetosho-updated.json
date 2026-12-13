@@ -1,7 +1,7 @@
 {
     "id": "animetosho-updated",
     "name": "AnimeTosho (Updated)",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "language": "typescript",
     "type": "anime-torrent-provider",
     "description": "AnimeTosho torrent provider with filter words and standard dub tags. Type filter words in the search box: bd, remux, web, dvd, dub (English audio), german, hevc, av1, 1080, 720... Put - in front to exclude (-web).",
@@ -9,7 +9,7 @@
     "icon": "https://raw.githubusercontent.com/faddix/seanime-animetosho-new/main/src/animetosho-new-logo.png",
     "lang": "multi",
     "userConfig": {
-        "version": 5,
+        "version": 4,
         "requiresConfig": false,
         "fields": [
             {
