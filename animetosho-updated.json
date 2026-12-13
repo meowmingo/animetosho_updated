@@ -1,7 +1,7 @@
 {
     "id": "animetosho-updated",
     "name": "AnimeTosho (Updated)",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "language": "typescript",
     "type": "anime-torrent-provider",
     "description": "AnimeTosho torrent provider with filter words and standard dub tags. Type filter words in the search box: bd, remux, web, dvd, dub (English audio), german, hevc, av1, 1080, 720... Put - in front to exclude (-web).",
@@ -9,7 +9,7 @@
     "icon": "https://raw.githubusercontent.com/faddix/seanime-animetosho-new/main/src/animetosho-new-logo.png",
     "lang": "multi",
     "userConfig": {
-        "version": 4,
+        "version": 5,
         "requiresConfig": false,
         "fields": [
             {
@@ -125,6 +125,30 @@
                         "label": "Date (newest first)"
                     }
                 ]
+            },
+            {
+                "type": "text",
+                "name": "defaultWords",
+                "label": "Default filter words (used when you type none, e.g. \"german\" or \"dub -web\")",
+                "default": ""
+            },
+            {
+                "type": "text",
+                "name": "minSeeders",
+                "label": "Hide torrents with fewer seeders than (TorBox-cached ones always stay)",
+                "default": "1"
+            },
+            {
+                "type": "switch",
+                "name": "onlyCached",
+                "label": "Only show TorBox-cached results (needs TorBox set up in Seanime's Debrid settings)",
+                "default": "false"
+            },
+            {
+                "type": "text",
+                "name": "seanimeUrl",
+                "label": "Seanime address (used to read your TorBox setup, only change if you moved Seanime's port)",
+                "default": "http://127.0.0.1:43211"
             }
         ]
     },
