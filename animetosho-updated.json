@@ -1,7 +1,7 @@
 {
     "id": "animetosho-updated",
     "name": "AnimeTosho (Updated)",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "language": "typescript",
     "type": "anime-torrent-provider",
     "description": "AnimeTosho torrent provider with filter words and standard dub tags. Type filter words in the search box: bd, remux, web, dvd, dub (English audio), german, hevc, av1, 1080, 720... Put - in front to exclude (-web).",
